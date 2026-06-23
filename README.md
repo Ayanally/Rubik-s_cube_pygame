@@ -1,1 +1,3 @@
-# Rubik-s_cube_pygame
+## Screenshot
+
+![2D Rubik's Cube](images/screenshot.png)
